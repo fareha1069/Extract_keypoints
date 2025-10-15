@@ -1,0 +1,19 @@
+# Ignore virtual environments
+alphapose-env/
+venv/
+.env/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore large model/data folders
+*.pkl
+*.h5
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+*.dll
+*.lib
